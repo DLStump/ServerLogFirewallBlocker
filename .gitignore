@@ -1,0 +1,5 @@
+blocked-ips.txt
+*.log
+*.log.*
+*.tmp
+*.bak
